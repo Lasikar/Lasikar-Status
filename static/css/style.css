@@ -33,10 +33,10 @@ a { color: var(--blue); }
 [data-theme="dark"] .logo-on-dark, [data-theme="dark"] .sun { display: block !important; }
 :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 main { line-height: 1.55; max-width: 860px; margin: 0 auto; padding: 3.5rem 1.5rem 3rem; }
-.page-title { font-size: clamp(2rem, 4.5vw, 3.4rem); font-weight: 700; letter-spacing: -.025em; line-height: 1.08; margin-bottom: 1.75rem; }
-h2 { font-size: 1.35rem; font-weight: 700; margin: 2.75rem 0 .9rem; }
+.page-title { font-size: 1.9rem; font-weight: 700; letter-spacing: -.02em; line-height: 1.15; margin-bottom: 1.25rem; }
+h2 { font-size: 1.1rem; font-weight: 700; margin: 2.25rem 0 .8rem; }
 .now { display: flex; gap: 1rem; align-items: center; padding: 1.35rem 1.5rem; border-radius: 12px; border: 1.5px solid var(--border); background: var(--bg-subtle); }
-.now strong { font-size: 1.25rem; display: block; }
+.now strong { font-size: 1.1rem; display: block; }
 .now p { color: var(--muted); font-size: .92rem; }
 .now .mark { width: 16px; height: 16px; border-radius: 50%; background: var(--none); flex: none; }
 .now.ok { background: var(--ok-bg); border-color: var(--ok); } .now.ok .mark { background: var(--ok); }
