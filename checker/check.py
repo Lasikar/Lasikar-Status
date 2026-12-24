@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Checks the four Lasikar addresses and writes status.json. Runs on GitHub every 5 minutes (.github/workflows/check.yml).
 
-    python3 check.py status.json
+    python3 checker/check.py status.json
 
 status.json: when the last check was, the state of each address, the days that were checked, and every problem.
 A problem begins only when an address fails three times in a row within a minute.

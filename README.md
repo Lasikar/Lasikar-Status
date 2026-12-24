@@ -4,12 +4,13 @@ The page `https://status.lasikar.com`. It runs on GitHub, not on our server, so 
 
 **This repo is public. Never put a key, a password or customer data here.**
 
-| File | What it does |
+| | What it does |
 |---|---|
-| `index.html`, `style.css`, `status.js` | the page |
+| `index.html` | the page |
+| `static/` | its `css`, `js`, `fonts` and `images` |
 | `message.txt` | a message for customers. Empty = no message |
-| `check.py` | asks the four addresses, three times before it calls one down |
-| `save.sh` | saves the result in the branch `data`, and once a month a copy in `history/` |
+| `checker/check.py` | asks the four addresses, three times before it calls one down |
+| `checker/save.sh` | saves the result in the branch `data`, and once a month a copy in `history/` |
 | `.github/workflows/check.yml` | runs both every 5 minutes (GitHub is sometimes some minutes late) |
 | `CNAME` | the address of the page. Do not delete |
 
@@ -20,9 +21,9 @@ To take it away, empty the file the same way. Example:
 > Planned maintenance tonight, 23:00 to 23:30 (Pakistan time). Fit and Move will not open during this time.
 
 ## Adding or changing an address
-In `check.py` (`SITES`) and in `status.js` (`SITES`), with the same short name.
+In `checker/check.py` (`SITES`) and in `static/js/status.js` (`SITES`), with the same short name.
 
 ## If it stops checking
 Actions > Check: press **Enable workflow** if GitHub switched it off, then **Run workflow**.
 
-The font is Outfit (SIL Open Font License, `fonts/OFL.txt`).
+Colours, font and sizes follow `css/style.css` of the website: change both together.

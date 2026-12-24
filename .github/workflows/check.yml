@@ -17,4 +17,4 @@ jobs:
           TOKEN: ${{ github.token }}
         run: |
           git clone -q --depth 1 --branch main "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
-          cd repo && bash save.sh
+          cd repo && bash checker/save.sh

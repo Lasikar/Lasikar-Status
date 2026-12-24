@@ -107,6 +107,9 @@
   }
   load(); setInterval(function () { if (!document.hidden) load(); }, 120000);
 
+  $('year').textContent = new Date().getFullYear();
+  function edge() { $('nav').classList.toggle('solid', window.scrollY > 40); }
+  window.addEventListener('scroll', edge); edge();
   $('theme').addEventListener('click', function () {
     var t = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', h = location.hostname.split('.');
     document.documentElement.setAttribute('data-theme', t);

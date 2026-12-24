@@ -1,5 +1,6 @@
 #!/bin/bash
-# Gets the last status.json, runs the check, saves it again. Runs on GitHub (.github/workflows/check.yml).
+# Gets the last status.json, runs the check, saves it again. Runs on GitHub (.github/workflows/check.yml),
+# from the top folder of the repo: bash checker/save.sh
 # The branch "data" holds only the newest status.json: each save replaces it, so the repo does not grow.
 # On the first run of a month a copy goes to main (history/status.json). It is a backup, and it keeps the schedule
 # alive: GitHub stops the schedule of a public repo after 60 days without a commit.
@@ -14,7 +15,7 @@ elif [ "$found" = 2 ]; then     # there is no such branch: the very first run, o
 else
     echo "GitHub did not answer. Nothing changed."; exit 1
 fi
-python3 check.py /tmp/status.json
+python3 checker/check.py /tmp/status.json
 [ -f /tmp/status.json ] || exit 0
 
 file=$(git hash-object -w /tmp/status.json)
