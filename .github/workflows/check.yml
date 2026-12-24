@@ -1,0 +1,20 @@
+name: Check
+on:
+  schedule:
+    - cron: "3-58/5 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: check
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check and save
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git clone -q --depth 1 --branch main "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
+          cd repo && bash save.sh

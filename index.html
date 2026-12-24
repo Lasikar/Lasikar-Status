@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>(function(){var t='light';try{var m=document.cookie.match(/(?:^|; )lsk_theme=(dark|light)/);t=m?m[1]:(localStorage.getItem('lsk_theme')||'light');}catch(e){}document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lasikar Status</title>
+<meta name="description" content="Is Lasikar working? The state of the website, sign-in, Fit and Move, and past problems.">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a href="https://lasikar.com" class="logo"><img class="on-light" src="images/logo-dark.png" alt="Lasikar"><img class="on-dark" src="images/logo-light.png" alt="Lasikar"></a>
+  <div class="actions">
+    <a href="mailto:support@lasikar.com?subject=Lasikar%20support%20request" class="link">Need help?</a>
+    <a href="https://auth.lasikar.com/login" class="link">Login</a>
+    <button type="button" id="theme" title="Switch between light and dark" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a.7.7 0 0 0-.9-.9 10 10 0 1 0 12.9 12.9.7.7 0 0 0-.9-.9z"/></svg></button>
+  </div>
+</nav>
+
+<main>
+  <h1>Lasikar Status</h1>
+  <section id="now" class="now wait" role="status"><span class="mark" aria-hidden="true"></span><div><strong>Checking…</strong><p>One moment.</p></div></section>
+  <section id="message" class="message" hidden></section>
+  <h2>Last 90 days</h2>
+  <section id="sites" class="card"></section>
+  <p class="legend"><span><i class="ok"></i>No problem</span><span><i class="some"></i>Down for a short time</span><span><i class="bad"></i>Down for over an hour</span><span><i class="none"></i>Not checked</span></p>
+  <h2>Past problems</h2>
+  <section id="past" class="card"><p class="empty">Loading…</p></section>
+  <noscript><p class="empty">This page needs JavaScript to show the state.</p></noscript>
+</main>
+
+<footer>
+  <div><a href="https://lasikar.com">Website</a><a href="https://lasikar.com/contact.html">Contact</a><a href="https://lasikar.com/privacy.html">Privacy</a><a href="https://lasikar.com/terms.html">Terms</a></div>
+  <span>Checked every few minutes from outside our server. Times are in your time zone.</span>
+</footer>
+<script src="status.js"></script>
+</body>
+</html>
