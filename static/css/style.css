@@ -84,3 +84,4 @@ i.ok { background: var(--ok); } i.some { background: var(--some); } i.bad { back
   main { padding: 2.5rem 1rem 1rem; } .site-footer { padding: 2rem 1rem; }
   .site, .problem, .now { padding-left: 1rem; padding-right: 1rem; } .site small { display: block; margin-left: 0; } .bars { gap: 1px; }
 }
+@media (max-width: 359px) { .nav-help { display: none; } .ends { font-size: .7rem; } }
