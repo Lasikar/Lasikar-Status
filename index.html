@@ -3,57 +3,57 @@
 <head>
 <meta charset="UTF-8">
 <script>(function(){var t='light';try{var m=document.cookie.match(/(?:^|; )lsk_theme=(dark|light)/);t=m?m[1]:(localStorage.getItem('lsk_theme')||'light');}catch(e){}document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');})();</script>
+<meta name="theme-color" id="bar" content="#F5F5F5"><script>if(document.documentElement.getAttribute('data-theme')==='dark')document.getElementById('bar').content='#0F0F0F';</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lasikar Status</title>
 <meta name="description" content="Is Lasikar working? The state of the website, sign-in, Fit and Move, and past problems.">
 <link rel="icon" href="static/images/icon.png">
+<link rel="preload" href="static/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="static/css/style.css">
 </head>
 <body>
-<nav id="nav">
-  <a href="https://lasikar.com" class="nav-logo"><img class="logo-on-light" src="static/images/logo-dark.png" alt="Lasikar"><img class="logo-on-dark" src="static/images/logo-light.png" alt="Lasikar"></a>
-  <div class="nav-actions">
-    <a href="mailto:support@lasikar.com?subject=Lasikar%20support%20request" class="nav-help" title="Email support@lasikar.com" aria-label="Need help?"><svg class="i" viewBox="0 0 512 512" aria-hidden="true"><path d="M464 256A208 208 0 1 0 48 256a208 208 0 1 0 416 0zM0 256a256 256 0 1 1 512 0A256 256 0 1 1 0 256zm169.8-90.7c7.9-22.3 29.1-37.3 52.8-37.3h58.3c34.9 0 63.1 28.3 63.1 63.1c0 22.6-12.1 43.5-31.7 54.8L280 264.4c-.2 13-10.9 23.6-24 23.6c-13.3 0-24-10.7-24-24V250.5c0-8.6 4.6-16.5 12.1-20.8l44.3-25.4c4.7-2.7 7.6-7.7 7.6-13.1c0-8.4-6.8-15.1-15.1-15.1H222.6c-3.4 0-6.4 2.1-7.5 5.3l-.4 1.2c-4.4 12.5-18.2 19-30.6 14.6s-19-18.2-14.6-30.6l.4-1.2zM224 352a32 32 0 1 1 64 0 32 32 0 1 1 -64 0z"/></svg><span>Need help?</span></a>
-    <a href="https://auth.lasikar.com/login" class="nav-login">Login</a>
-    <a href="https://auth.lasikar.com/register" class="nav-register">Register</a>
-    <button type="button" class="theme-toggle" id="theme" title="Switch between light and dark" aria-label="Switch between light and dark"><svg class="i moon" viewBox="0 0 384 512" aria-hidden="true"><path d="M223.5 32C100 32 0 132.3 0 256S100 480 223.5 480c60.6 0 115.5-24.2 155.8-63.4c5-4.9 6.3-12.5 3.1-18.7s-10.1-9.7-17-8.5c-9.8 1.7-19.8 2.6-30.1 2.6c-96.9 0-175.5-78.8-175.5-176c0-65.8 36-123.1 89.3-153.3c6.1-3.5 9.2-10.5 7.7-17.3s-7.3-11.9-14.3-12.5c-6.3-.5-12.6-.8-19-.8z"/></svg><svg class="i sun" viewBox="0 0 512 512" aria-hidden="true"><path d="M361.5 1.2c5 2.1 8.6 6.6 9.6 11.9L391 121l107.9 19.8c5.3 1 9.8 4.6 11.9 9.6s1.5 10.7-1.6 15.2L446.9 256l62.3 90.3c3.1 4.5 3.7 10.2 1.6 15.2s-6.6 8.6-11.9 9.6L391 391 371.1 498.9c-1 5.3-4.6 9.8-9.6 11.9s-10.7 1.5-15.2-1.6L256 446.9l-90.3 62.3c-4.5 3.1-10.2 3.7-15.2 1.6s-8.6-6.6-9.6-11.9L121 391 13.1 371.1c-5.3-1-9.8-4.6-11.9-9.6s-1.5-10.7 1.6-15.2L65.1 256 2.8 165.7c-3.1-4.5-3.7-10.2-1.6-15.2s6.6-8.6 11.9-9.6L121 121 140.9 13.1c1-5.3 4.6-9.8 9.6-11.9s10.7-1.5 15.2 1.6L256 65.1 346.3 2.8c4.5-3.1 10.2-3.7 15.2-1.6zM160 256a96 96 0 1 1 192 0 96 96 0 1 1 -192 0zm224 0a128 128 0 1 0 -256 0 128 128 0 1 0 256 0z"/></svg></button>
-  </div>
-</nav>
+<header class="top">
+  <a href="https://lasikar.com" class="logo" aria-label="Lasikar"><svg aria-hidden="true" viewBox="0 0 473 125" fill="none" xmlns="http://www.w3.org/2000/svg"><g><path d="M17.8692 105.735H64.9502V122.859H0V28.4248H17.8377L17.8692 105.735Z" fill="currentColor"/><path d="M148.41 122.859H130.572V112.157H130.32C123.947 120.719 115.85 125 106.029 125C95.2007 125 86.3904 121.349 79.5981 114.046C72.8058 106.743 69.4062 97.5125 69.3992 86.3552C69.3992 75.2749 72.7988 66.0868 79.5981 58.7909C86.3974 51.4949 95.1937 47.8574 105.987 47.8784C115.892 47.8784 123.989 52.1174 130.278 60.5956H130.53V49.9769H148.368L148.41 122.859ZM124.486 102.084C128.376 97.7915 130.531 92.2057 130.531 86.4129C130.531 80.6201 128.376 75.0343 124.486 70.742C122.526 68.6784 120.166 67.0352 117.55 65.9123C114.935 64.7894 112.118 64.2103 109.272 64.2103C106.425 64.2103 103.608 64.7894 100.993 65.9123C98.3773 67.0352 96.0176 68.6784 94.0571 70.742C90.167 75.0343 88.0125 80.6201 88.0125 86.4129C88.0125 92.2057 90.167 97.7915 94.0571 102.084C96.0176 104.147 98.3773 105.791 100.993 106.914C103.608 108.036 106.425 108.616 109.272 108.616C112.118 108.616 114.935 108.036 117.55 106.914C120.166 105.791 122.526 104.147 124.486 102.084Z" fill="currentColor"/><path d="M222.299 72.5048H205.186C205.257 71.051 204.98 69.6014 204.377 68.2764C203.775 66.9514 202.865 65.7894 201.723 64.8871C199.401 63.0824 196.232 62.18 192.217 62.18C188.523 62.18 185.725 62.8795 183.823 64.2785C182.9 64.9303 182.152 65.8003 181.647 66.8108C181.142 67.8214 180.894 68.9412 180.927 70.0705C180.877 71.4276 181.243 72.7673 181.976 73.9108C182.877 75.0933 184.135 75.9542 185.564 76.3662C187.092 76.909 188.647 77.3713 190.223 77.7511C191.622 78.0869 193.696 78.4367 196.445 78.8004C199.194 79.1642 201.314 79.5139 202.804 79.8497C206.361 80.5849 209.866 81.5523 213.296 82.7457C216.764 84.0258 219.694 86.4453 221.607 89.608C223.819 93.353 224.911 97.6533 224.755 102C224.755 109.639 221.733 115.389 215.689 119.25C209.813 123.027 202.01 124.916 192.279 124.916C182.794 124.916 175.197 122.692 169.489 118.243C166.774 116.112 164.6 113.371 163.141 110.243C161.683 107.115 160.982 103.687 161.095 100.237H178.335C178.321 101.69 178.671 103.123 179.353 104.406C180.035 105.689 181.027 106.78 182.238 107.582C185.208 109.575 188.737 110.568 192.311 110.415C196.662 110.415 200.1 109.681 202.625 108.212C203.778 107.633 204.743 106.742 205.412 105.639C206.08 104.537 206.423 103.268 206.403 101.979C206.473 100.544 206.107 99.1208 205.354 97.8972C204.443 96.7082 203.191 95.8259 201.765 95.3685C200.285 94.8098 198.771 94.3472 197.232 93.9834C195.896 93.7036 193.822 93.3923 191.01 93.0496C188.198 92.7068 186.078 92.413 184.651 92.1682C181.075 91.4484 177.544 90.5235 174.075 89.3981C170.669 88.1005 167.808 85.6798 165.964 82.5359C163.773 78.7346 162.7 74.3918 162.869 70.0076C162.869 62.7886 165.45 57.2729 170.612 53.4605C175.775 49.6481 183.014 47.7384 192.332 47.7314C201.72 47.7314 209.064 49.8929 214.367 54.2159C219.669 58.539 222.313 64.6352 222.299 72.5048Z" fill="currentColor"/><path d="M237.241 122.859V49.9769H255.078V122.859H237.241Z" fill="currentColor"/><path d="M288.131 80.0596L316.461 49.9769H340.259L307.899 83.837L340.259 122.859H317.846L295.937 96.145L288.131 104.707V122.838H270.293V49.9769H288.131V80.0596Z" fill="currentColor"/><path d="M419.552 122.859H401.715V112.157H401.452C395.087 120.719 386.99 125 377.162 125C366.333 125 357.523 121.349 350.73 114.046C343.938 106.743 340.538 97.5125 340.531 86.3552C340.531 75.2749 343.931 66.0868 350.73 58.7909C357.53 51.4949 366.33 47.8574 377.13 47.8784C387.035 47.8784 395.132 52.1174 401.421 60.5956H401.683V49.9769H419.521L419.552 122.859ZM395.639 102.084C399.529 97.7915 401.684 92.2057 401.684 86.4129C401.684 80.6201 399.529 75.0343 395.639 70.742C393.679 68.6784 391.319 67.0352 388.703 65.9123C386.088 64.7894 383.271 64.2103 380.425 64.2103C377.578 64.2103 374.762 64.7894 372.146 65.9123C369.531 67.0352 367.171 68.6784 365.21 70.742C361.32 75.0343 359.166 80.6201 359.166 86.4129C359.166 92.2057 361.32 97.7915 365.21 102.084C367.171 104.147 369.531 105.791 372.146 106.914C374.762 108.036 377.578 108.616 380.425 108.616C383.271 108.616 386.088 108.036 388.703 106.914C391.319 105.791 393.679 104.147 395.639 102.084Z" fill="currentColor"/><path d="M451.901 122.859H434.651V49.9769H450.516V60.0499H450.768C455.553 51.9076 462.198 47.8364 470.704 47.8364H472.215V65.9678H468.018C465.987 65.9313 463.969 66.2951 462.079 67.0387C460.188 67.7822 458.463 68.8909 457.001 70.3013C453.982 73.1024 452.157 76.9569 451.901 81.0669V122.859Z" fill="currentColor"/><path d="M234.114 12.1086L220.935 25.277L233.044 37.3856L246.223 24.2067L259.391 37.3856L271.5 25.277L258.321 12.1086L246.223 0L234.114 12.1086Z" style="fill:var(--blue)"/></g></svg></a>
+  <a href="mailto:support@lasikar.com?subject=Lasikar%20support%20request" class="btn desk" title="Email support@lasikar.com">Need help?</a>
+  <a href="https://auth.lasikar.com/login" class="btn">Sign in</a>
+  <a href="https://auth.lasikar.com/register" class="btn main">Register</a>
+  <button type="button" class="btn square theme desk" title="Switch between light and dark" aria-label="Switch between light and dark"><svg class="i moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg><svg class="i sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></button>
+</header>
 
 <main>
-  <h1 class="page-title">Lasikar Status</h1>
-  <section id="now" class="now wait" role="status"><span class="mark" aria-hidden="true"></span><div><strong>Checking…</strong><p>One moment.</p></div></section>
-  <section id="message" class="message" hidden></section>
-  <h2>Last 90 days</h2>
-  <section id="sites" class="card"></section>
-  <p class="legend"><span><i class="ok"></i>No problem</span><span><i class="some"></i>Down for a short time</span><span><i class="bad"></i>Down for over an hour</span><span><i class="none"></i>Not checked</span></p>
-  <h2>Past problems</h2>
-  <section id="past" class="card"><p class="empty">Loading…</p></section>
-  <p class="note">Checked every few minutes from outside our server. Times are in your time zone.</p>
+  <div class="page"><p class="name">Status</p>
+    <section id="now" class="now" role="status"><h1><i aria-hidden="true"></i><span id="title">Checking…</span></h1><p id="text">One moment.</p></section></div>
+  <section id="message" class="message" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><p></p></section>
+
+  <div class="head"><h2>Last 90 days</h2><p>Checked every few minutes<span class="desk">, from outside our server</span></p></div>
+  <section class="panel">
+    <div class="cols" aria-hidden="true"><span>Part</span><span class="ends"><span>90 days ago</span><span>Today</span></span><span>Worked</span><span>Now</span></div>
+    <div id="sites"></div>
+    <div class="foot"><p class="ends" aria-hidden="true"><span>90 days ago</span><span>Today</span></p>
+      <ul class="legend"><li><i class="key ok"></i>No problem</li><li><i class="key some"></i>Down for up to an hour</li><li><i class="key bad"></i>Down for longer</li><li><i class="key none"></i>Not checked</li></ul></div>
+  </section>
+
+  <div class="head"><h2>Past problems</h2><p>Times are in your time zone</p></div>
+  <section id="past" class="panel"><p class="empty">Loading…</p></section>
   <noscript><p class="empty">This page needs JavaScript to show the state.</p></noscript>
 </main>
 
-<footer class="site-footer">
-  <div class="footer-top">
-    <a href="https://lasikar.com" class="footer-logo"><img class="logo-on-light" src="static/images/logo-dark.png" alt="Lasikar"><img class="logo-on-dark" src="static/images/logo-light.png" alt="Lasikar"></a>
-    <div class="footer-social">
-        <a href="https://www.linkedin.com/company/thelasikar/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i" viewBox="0 0 448 512" aria-hidden="true"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></a>
-        <a href="https://www.youtube.com/@thelasikar" target="_blank" rel="noopener" aria-label="YouTube"><svg class="i" viewBox="0 0 576 512" aria-hidden="true"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg></a>
-        <a href="https://www.instagram.com/thelasikar/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i" viewBox="0 0 448 512" aria-hidden="true"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a>
-        <a href="https://x.com/thelasikar" target="_blank" rel="noopener" aria-label="X / Twitter"><svg class="i" viewBox="0 0 512 512" aria-hidden="true"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg></a>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <div class="footer-links">
-        <a href="https://lasikar.com/features.html">Features</a>
-        <a href="https://lasikar.com/industries.html">Industries</a>
-        <a href="https://lasikar.com/pricing.html">Pricing</a>
-        <a href="https://lasikar.com/studio.html">Studio</a>
-        <a href="https://lasikar.com/contact.html">Contact</a>
-        <a href="https://lasikar.com/privacy.html">Privacy</a>
-        <a href="https://lasikar.com/terms.html">Terms</a>
-    </div>
-    <span class="footer-copy">© <span id="year">2026</span> Lasikar</span>
+<footer class="bottom">
+  <span class="copy">© <span id="year">2026</span> Lasikar</span>
+  <a href="mailto:support@lasikar.com?subject=Lasikar%20support%20request" class="phone">Need help?</a>
+  <a href="https://lasikar.com/features.html">Features</a>
+  <a href="https://lasikar.com/industries.html">Industries</a>
+  <a href="https://lasikar.com/pricing.html">Pricing</a>
+  <a href="https://lasikar.com/studio.html">Studio</a>
+  <a href="https://lasikar.com/contact.html">Contact</a>
+  <a href="https://lasikar.com/privacy.html">Privacy</a>
+  <a href="https://lasikar.com/terms.html">Terms</a>
+  <div class="social">
+    <a href="https://www.linkedin.com/company/thelasikar/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i brand" viewBox="0 0 448 512" aria-hidden="true"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></a>
+    <a href="https://www.youtube.com/@thelasikar" target="_blank" rel="noopener" aria-label="YouTube"><svg class="i brand" viewBox="0 0 576 512" aria-hidden="true"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg></a>
+    <a href="https://www.instagram.com/thelasikar/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i brand" viewBox="0 0 448 512" aria-hidden="true"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a>
+    <a href="https://x.com/thelasikar" target="_blank" rel="noopener" aria-label="X"><svg class="i brand" viewBox="0 0 512 512" aria-hidden="true"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg></a>
+    <button type="button" class="btn square theme phone" title="Switch between light and dark" aria-label="Switch between light and dark"><svg class="i moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg><svg class="i sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></button>
   </div>
 </footer>
 <script src="static/js/status.js"></script>

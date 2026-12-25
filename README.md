@@ -26,4 +26,4 @@ In `checker/check.py` (`SITES`) and in `static/js/status.js` (`SITES`), with the
 ## If it stops checking
 Actions > Check: press **Enable workflow** if GitHub switched it off, then **Run workflow**.
 
-Colours, font and sizes follow `css/style.css` of the website: change both together.
+Colours, font (Inter, free licence in `static/fonts/`) and sizes are those of Auth, Fit and Move (`app.css`), light and dark. Dates are DD/MM/YY.
