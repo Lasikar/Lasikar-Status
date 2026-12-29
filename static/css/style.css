@@ -41,8 +41,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .btn { display: inline-flex; align-items: center; justify-content: center; height: 36px; padding: 0 14px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); box-shadow: var(--small); font-weight: 500; white-space: nowrap; transition: background .15s; }
 .btn:hover { background: var(--hover); }
 .btn:active { transform: translateY(1px); }
-.btn.main { background: #246DEE; border-color: #246DEE; color: #FFFFFF; }
-.btn.main:hover { background: #1C5BD0; border-color: #1C5BD0; }
 .btn.square { width: 36px; padding: 0; }
 .btn:focus-visible { box-shadow: 0 0 0 3px color-mix(in srgb, var(--blue) 45%, transparent); }
 
